@@ -1,0 +1,19 @@
+--- Global ---.DS_Store*.log.env.env.local.vscode/.idea/--- Python / FastAPI (api/) ---api/pycache/api/.py[cod]
+api/venv/
+api/.venv/
+api/env/
+api/.pytest_cache/
+api/.coverage
+api/htmlcov/
+api/alembic.ini  # Optional: keep if strictly local, ignore if secrets inside
+api/.sqlite--- Node / Next.js (web/) ---web/node_modules/web/.next/web/out/web/build/web/dist/web/.pnpweb/.pnp.jsweb/coverage/web/*.tsbuildinfo
+__pycache__/
+
+.env
+/web/.env.local
+note.txt
+plain_prompt.txt
+
+web/node_modules
+web/.next
+web/.env.local
